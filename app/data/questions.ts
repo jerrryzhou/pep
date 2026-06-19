@@ -50,7 +50,7 @@ export const steps: Step[] = [
               dosage: '2–12mg weekly subcutaneous',
               description:
                 'Retatrutide simultaneously activates three receptors (GLP-1, GIP, and glucagon), making it the most potent fat loss compound currently known. Phase 3 trials have recorded body weight reductions of up to 24%, exceeding every approved alternative. It is not yet FDA-approved but is available through research chemical suppliers.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 weightLoss: 'Up to 24%',
                 mechanism: 'Triple (GLP-1 + GIP + Glucagon)',
@@ -65,7 +65,7 @@ export const steps: Step[] = [
               dosage: '0.25–2.4mg weekly subcutaneous',
               description:
                 'Semaglutide is a GLP-1 receptor agonist first developed for type 2 diabetes and later approved for weight management under the brand name Wegovy. It works by slowing gastric emptying and reducing appetite. Clinical trials showed an average reduction of around 15% of body weight, and its long safety record makes it the most trusted option in this category.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 weightLoss: '~15%',
                 mechanism: 'GLP-1 agonist',
@@ -80,7 +80,7 @@ export const steps: Step[] = [
               dosage: '2.5–15mg weekly subcutaneous',
               description:
                 'Tirzepatide targets both the GLP-1 and GIP receptors, giving it a dual mechanism that consistently outperforms semaglutide in clinical comparisons. Approved as Mounjaro for diabetes and Zepbound for weight loss, it has shown reductions of up to 22% of body weight. It is currently the strongest FDA-approved option available for fat loss.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 weightLoss: 'Up to 22%',
                 mechanism: 'Dual (GLP-1 + GIP)',
@@ -111,7 +111,7 @@ export const steps: Step[] = [
               dosage: '100–600mcg intranasal, 1–2x daily',
               description:
                 'Semax is a synthetic peptide derived from ACTH, originally developed in Russia as a cognitive enhancer and neuroprotective drug. It works primarily by upregulating brain-derived neurotrophic factor (BDNF) and other neurotrophins, which strengthens synaptic connections and supports memory consolidation. Effects are typically felt within 20–30 minutes of intranasal use and include sharper focus, improved recall, and a clear-headed mental state.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Focus, memory, neuroprotection',
                 mechanism: 'BDNF upregulation, ACTH analog',
@@ -126,7 +126,7 @@ export const steps: Step[] = [
               dosage: '250–500mcg intranasal, 1–2x daily',
               description:
                 'Selank is a synthetic heptapeptide developed in Russia with both anxiolytic and nootropic properties. It modulates GABA-A receptors and increases BDNF expression, producing a calming effect without sedation or any risk of dependency. It is commonly used to reduce anxiety, improve focus under stress, and enhance working memory. Unlike benzodiazepines, it carries no withdrawal risk and does not blunt cognitive performance.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Anxiety relief, mental clarity',
                 mechanism: 'GABA modulation, BDNF upregulation',
@@ -157,7 +157,7 @@ export const steps: Step[] = [
               dosage: '250–500mcg subcutaneous or oral, 2x daily',
               description:
                 'BPC-157 is a pentadecapeptide derived from a protein found in gastric juice. It has shown a strong ability to accelerate healing across a wide range of tissue types, including tendons, ligaments, muscle, and nerves, by upregulating growth factor receptors and promoting angiogenesis at the injury site. It is one of the most researched healing peptides available and is commonly used both near the injury site via injection and systemically via oral administration.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Tendon, muscle & nerve repair',
                 mechanism: 'Growth factor upregulation, angiogenesis',
@@ -172,7 +172,7 @@ export const steps: Step[] = [
               dosage: '2–2.5mg subcutaneous, 2x weekly',
               description:
                 'TB-500 is a synthetic version of Thymosin Beta-4, a naturally occurring peptide found throughout the body. It works by promoting actin regulation and cell migration to sites of damage, enabling faster repair of muscle, connective tissue, and blood vessels. Unlike BPC-157, which works best near the injury site, TB-500 acts systemically, making it well suited for widespread inflammation, slow-healing injuries, or use alongside BPC-157 as a stack.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Systemic repair & inflammation',
                 mechanism: 'Actin regulation, cell migration',
@@ -214,7 +214,7 @@ export const steps: Step[] = [
               dosage: '1–2mg subcutaneous or topical, daily',
               description:
                 'GHK-Cu is a naturally occurring copper peptide found in human plasma that declines sharply with age. It stimulates collagen and elastin synthesis, promotes hair follicle growth, and acts as a potent antioxidant and anti-inflammatory agent. It can be administered subcutaneously for systemic effect or applied topically for localized skin improvement, and is one of the best-studied peptides for visible signs of aging.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Skin rejuvenation, hair growth',
                 mechanism: 'Collagen synthesis, antioxidant',
@@ -229,7 +229,7 @@ export const steps: Step[] = [
               dosage: '200–500mcg subcutaneous or oral, 1–2x daily',
               description:
                 'KPV is a tripeptide derived from the C-terminal end of alpha-MSH with potent anti-inflammatory properties. It works by directly inhibiting inflammatory signaling pathways in skin cells, making it effective for conditions such as acne, eczema, and psoriasis. It also accelerates wound healing and barrier repair. It is well tolerated, non-hormonal, and can be combined with GHK-Cu for a more comprehensive skin protocol.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Skin inflammation & healing',
                 mechanism: 'Alpha-MSH derivative, anti-inflammatory',
@@ -260,7 +260,7 @@ export const steps: Step[] = [
               dosage: '0.5–1mg subcutaneous, daily until desired tan',
               description:
                 'Melanotan II is a synthetic analog of alpha-MSH that stimulates melanogenesis, the natural production of melanin in the skin. It produces a deep, even tan without prolonged UV exposure, and significantly boosts the skin\'s response to sunlight, reducing the amount needed to maintain color. Side effects include appetite suppression, increased libido, and temporary facial flushing. A loading phase is typically run over 1–2 weeks followed by a maintenance dose.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Skin tanning & pigmentation',
                 mechanism: 'Melanocortin receptor agonist',
@@ -291,7 +291,7 @@ export const steps: Step[] = [
               dosage: 'Administered by a medical professional per session',
               description:
                 'Aqualyx is an injectable compound containing deoxycholic acid that dissolves fat cells when injected directly into localized deposits. It is commonly used for areas such as the chin, abdomen, and flanks where bloating or fat accumulation is cosmetically visible. Results are permanent for treated fat cells, though multiple sessions spaced several weeks apart are typically required. It is a clinical procedure and should only be performed by a qualified practitioner.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 primaryBenefit: 'Localized fat dissolution',
                 mechanism: 'Deoxycholic acid, lipid membrane disruption',
@@ -322,7 +322,7 @@ export const steps: Step[] = [
               dosage: '200–500mg weekly (various esters)',
               description:
                 'Testosterone is the primary male sex hormone and the baseline compound for any serious muscle-building protocol. It increases protein synthesis, nitrogen retention, and red blood cell production, producing substantial gains in both muscle mass and strength. It is the most well-understood anabolic compound available and forms the base of virtually every cycle. Side effects are manageable with standard ancillaries such as an aromatase inhibitor.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 anabolicRating: '100 (baseline)',
                 mechanism: 'Androgen receptor agonist',
@@ -337,7 +337,7 @@ export const steps: Step[] = [
               dosage: '200–400mg weekly (acetate or enanthate)',
               description:
                 'Trenbolone is a veterinary-derived anabolic steroid with an anabolic-to-androgenic ratio roughly five times that of testosterone. It does not aromatize, so it produces no estrogen-related water retention, resulting in lean, dense muscle gains. It dramatically increases nitrogen retention and nutrient efficiency while simultaneously reducing body fat. It carries significant side effects including sleep disruption, cardiovascular strain, and androgenic effects, and is not recommended for first-time users.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 anabolicRating: '500',
                 mechanism: 'Androgen receptor agonist, no aromatization',
@@ -352,7 +352,7 @@ export const steps: Step[] = [
               dosage: '20–80mg daily (oral)',
               description:
                 'Oxandrolone, sold under the brand name Anavar, is a mild oral anabolic steroid well known for producing lean, dry muscle gains with relatively low androgenic side effects. It is commonly used during cutting phases to preserve muscle mass in a caloric deficit, and produces noticeable strength increases without significant water retention. It is FDA-approved for muscle wasting conditions, making it one of the better-studied oral anabolic compounds and a reasonable starting point for those new to anabolics.',
-              affiliateLink: 'YOUR_AFFILIATE_LINK_HERE',
+              affiliateLink: 'https://puritypeptides.is/?sld=jerryzhou15',
               comparison: {
                 anabolicRating: '322–630',
                 mechanism: 'Oral androgen receptor agonist',
